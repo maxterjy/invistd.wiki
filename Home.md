@@ -9,7 +9,7 @@ Data Structure & Algorithms
 ***
 
 Concurrency
-* Threads In Linux
+* Concurrency In Linux
 * * [Process](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/process.pdf)
 * * [Thread Overview](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/thread_overview.pdf)
 * * [Thread Creation Termination](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/thread_creation_termination.pdf)
@@ -20,10 +20,11 @@ Concurrency
 
 <br/>
 
-* Threads In Android
+* Concurrency In Android
 * * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
 * * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
 * * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
+* * [Handle Fragment and AysncTask on Device Rotation in Android](https://medium.com/@thachphamminh/android-fragment-asynctaks-and-device-rotation-dc5d2cd7b5fb)
 ***
 
 
