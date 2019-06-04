@@ -24,7 +24,7 @@ Concurrency
 * * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
 * * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
 * * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
-* * [Handle Fragment and AysncTask on Device Rotation in Android](https://medium.com/@thachphamminh/android-fragment-asynctaks-and-device-rotation-dc5d2cd7b5fb)
+* * [Fragment & AysncTask on Device Rotation](https://medium.com/@thachphamminh/android-fragment-asynctaks-and-device-rotation-dc5d2cd7b5fb)
 ***
 
 
