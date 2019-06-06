@@ -6,6 +6,9 @@ Data Structure & Algorithms
 * Recursion  
 * * [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
 * * [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
+
+* Dynamic Programming  
+* * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
 ***
 
 Concurrency
