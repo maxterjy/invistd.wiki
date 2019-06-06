@@ -7,6 +7,9 @@ Data Structure & Algorithms
 * * [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
 * * [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
 
+* Greedy  
+* * [TopCoder Grocery Bagger](https://medium.com/@maxterjy/topcoder-grocery-bagger-fbadb096d83f)
+
 * Dynamic Programming  
 * * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
 ***
