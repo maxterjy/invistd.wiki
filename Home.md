@@ -2,6 +2,14 @@ Table of content
 
 ***
 
+Android
+* * [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
+* * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
+* * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
+* * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
+* * [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
+***
+
 Data Structure & Algorithms  
 * Recursion  
 * * [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
@@ -14,7 +22,7 @@ Data Structure & Algorithms
 * * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
 ***
 
-* Thread In Linux
+* Linux
 * * [Process](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/process.pdf)
 * * [Thread Overview](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/thread_overview.pdf)
 * * [Thread Creation Termination](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/thread_creation_termination.pdf)
@@ -22,8 +30,9 @@ Data Structure & Algorithms
 * * [Condition Variable](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/pthread_condition_variable.pdf)
 * * Applications
 * * * [Build Responsive UI Using Multiple Threads](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/sample/build_responsive_user_interaction.pdf)
+* * [File](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_FILE.pdf)
+* * [Buffer/Unbuffered IO](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_Buffered_Unbuffered.pdf)
 ***
-
 
 * Android Native Development Kit (NDK)
 * * [Add C++ To Android Project](https://github.com/maxterjy/invistd/blob/master/android/ndk/Add%20C%2B%2B%20To%20Android%20Project.pdf)
@@ -34,17 +43,6 @@ Data Structure & Algorithms
 * * * [clang++](https://github.com/maxterjy/invistd/blob/master/android/ndk/clang%2B%2B%20manual.pdf)
 ***
 
-Input/Output (I/O)
-* * [File](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_FILE.pdf)
-* * [Buffer/Unbuffered IO](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_Buffered_Unbuffered.pdf)
-***
 
-Android
-* * [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
-* * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
-* * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
-* * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
-* * [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
-***
 
 
