@@ -48,6 +48,8 @@ Input/Output (I/O)
 * * [Buffer/Unbuffered IO](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_Buffered_Unbuffered.pdf)
 ***
 
-
+Kotlin
+* * [higher order functions in anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
+***
 
 
