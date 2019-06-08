@@ -4,10 +4,11 @@ Table of content
 
 Android
 * [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
+* [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
 * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
 * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
 * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
-* [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
+
 ***
 
 Android Native Development Kit (NDK)
