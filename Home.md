@@ -10,6 +10,15 @@ Android
 * * [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
 ***
 
+* Android Native Development Kit (NDK)
+* * [Add C++ To Android Project](https://github.com/maxterjy/invistd/blob/master/android/ndk/Add%20C%2B%2B%20To%20Android%20Project.pdf)
+* * [Cross CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Cross%20CPU%20Archiectures%20Application.pdf)
+* * [Specific CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Specific%20CPU%20Architectures%20Application.pdf)
+* *  Standalone Toolchains
+* * * [g++](https://github.com/maxterjy/invistd/blob/master/android/ndk/g%2B%2B%20manual.pdf)
+* * * [clang++](https://github.com/maxterjy/invistd/blob/master/android/ndk/clang%2B%2B%20manual.pdf)
+***
+
 Data Structure & Algorithms  
 * Recursion  
 * * [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
@@ -33,16 +42,3 @@ Data Structure & Algorithms
 * * [File](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_FILE.pdf)
 * * [Buffer/Unbuffered IO](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_Buffered_Unbuffered.pdf)
 ***
-
-* Android Native Development Kit (NDK)
-* * [Add C++ To Android Project](https://github.com/maxterjy/invistd/blob/master/android/ndk/Add%20C%2B%2B%20To%20Android%20Project.pdf)
-* * [Cross CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Cross%20CPU%20Archiectures%20Application.pdf)
-* * [Specific CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Specific%20CPU%20Architectures%20Application.pdf)
-* *  Standalone Toolchains
-* * * [g++](https://github.com/maxterjy/invistd/blob/master/android/ndk/g%2B%2B%20manual.pdf)
-* * * [clang++](https://github.com/maxterjy/invistd/blob/master/android/ndk/clang%2B%2B%20manual.pdf)
-***
-
-
-
-
