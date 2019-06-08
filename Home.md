@@ -14,8 +14,7 @@ Data Structure & Algorithms
 * * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
 ***
 
-Concurrency
-* Concurrency In Linux
+* Thread In Linux
 * * [Process](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/process.pdf)
 * * [Thread Overview](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/thread_overview.pdf)
 * * [Thread Creation Termination](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/thread_creation_termination.pdf)
@@ -23,14 +22,6 @@ Concurrency
 * * [Condition Variable](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/pthread_condition_variable.pdf)
 * * Applications
 * * * [Build Responsive UI Using Multiple Threads](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/sample/build_responsive_user_interaction.pdf)
-
-<br/>
-
-* Concurrency In Android
-* * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
-* * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
-* * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
-* * [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
 ***
 
 
@@ -48,8 +39,12 @@ Input/Output (I/O)
 * * [Buffer/Unbuffered IO](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/io/IO_Buffered_Unbuffered.pdf)
 ***
 
-Kotlin
+Android
 * * [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
+* * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
+* * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
+* * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
+* * [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
 ***
 
 
