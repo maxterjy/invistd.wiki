@@ -49,7 +49,7 @@ Input/Output (I/O)
 ***
 
 Kotlin
-* * [higher order functions in anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
+* * [Higher order functions in anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
 ***
 
 
