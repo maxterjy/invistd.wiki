@@ -3,6 +3,7 @@ Table of content
 ***
 
 Android
+* [Data Binding on Fragment, RecyclerView](https://medium.com/@maxterjy/android-data-binding-on-fragment-recyclerview-4107e502aeac)
 * [ViewModel, LiveData](https://medium.com/@maxterjy/android-viewmodel-livedata-ba5e626c734a)
 * [Tag merge](https://medium.com/@maxterjy/android-merge-tag-7be92780bf5a)
 * [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
