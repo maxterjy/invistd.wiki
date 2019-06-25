@@ -33,6 +33,9 @@ Data Structure & Algorithms
 
 * Dynamic Programming  
 * * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
+
+* Divide and Conquer
+* * [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
 ***
 
 Linux
