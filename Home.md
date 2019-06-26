@@ -3,6 +3,7 @@ Table of content
 ***
 
 Android
+* [Safe Args for Navigation](https://medium.com/@maxterjy/android-safe-args-for-navigation-856aa410fa05)
 * [Data Binding on Fragment, RecyclerView](https://medium.com/@maxterjy/android-data-binding-on-fragment-recyclerview-4107e502aeac)
 * [ViewModel, LiveData](https://medium.com/@maxterjy/android-viewmodel-livedata-ba5e626c734a)
 * [Tag merge](https://medium.com/@maxterjy/android-merge-tag-7be92780bf5a)
