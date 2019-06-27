@@ -20,11 +20,12 @@ Android
 ***
 
 Algorithms  
-* [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
-* [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
+* [Bubble Sort](https://medium.com/@maxterjy/bubble-sort-ad046d23be71?sk=f87ffbac323db18524a36d3052a6eabf)
 * [TopCoder Grocery Bagger](https://medium.com/@maxterjy/topcoder-grocery-bagger-fbadb096d83f)
 * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
 * [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
+* [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
+* [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
 ***
 
 Linux
