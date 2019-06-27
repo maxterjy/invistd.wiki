@@ -29,6 +29,8 @@ Algorithms
 
 Kotlin
 * [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
+* Kotlin for C++ Programmer
+* Collection
 ***
 
 Linux
