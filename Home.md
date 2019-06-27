@@ -15,6 +15,15 @@ Android
 
 ***
 
+Algorithms  
+* [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
+* [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
+* [TopCoder Grocery Bagger](https://medium.com/@maxterjy/topcoder-grocery-bagger-fbadb096d83f)
+* [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
+* [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
+***
+
+
 Android Native Development Kit (NDK)
 * [Add C++ To Android Project](https://github.com/maxterjy/invistd/blob/master/android/ndk/Add%20C%2B%2B%20To%20Android%20Project.pdf)
 * [Cross CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Cross%20CPU%20Archiectures%20Application.pdf)
@@ -24,13 +33,7 @@ Android Native Development Kit (NDK)
 * * [clang++](https://github.com/maxterjy/invistd/blob/master/android/ndk/clang%2B%2B%20manual.pdf)
 ***
 
-Data Structure & Algorithms  
-* [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
-* [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
-* [TopCoder Grocery Bagger](https://medium.com/@maxterjy/topcoder-grocery-bagger-fbadb096d83f)
-* [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
-* [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
-***
+
 
 Linux
 * [Process](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/process.pdf)
