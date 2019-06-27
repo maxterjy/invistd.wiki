@@ -12,7 +12,11 @@ Android
 * [Kernel Process & Thread Overview](https://github.com/maxterjy/invistd/blob/master/android/concurrency/kernel_process_thread_overview.pdf)
 * [Main Thread (UI Thread)](https://github.com/maxterjy/invistd/blob/master/android/concurrency/main_thread.pdf)
 * [Loop Thread](https://github.com/maxterjy/invistd/blob/master/android/concurrency/loop_thread.pdf)
-
+* [Add C++ To Android Project](https://github.com/maxterjy/invistd/blob/master/android/ndk/Add%20C%2B%2B%20To%20Android%20Project.pdf)
+* [Cross CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Cross%20CPU%20Archiectures%20Application.pdf)
+* [Specific CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Specific%20CPU%20Architectures%20Application.pdf)
+* [g++](https://github.com/maxterjy/invistd/blob/master/android/ndk/g%2B%2B%20manual.pdf)
+* [clang++](https://github.com/maxterjy/invistd/blob/master/android/ndk/clang%2B%2B%20manual.pdf)
 ***
 
 Algorithms  
@@ -22,18 +26,6 @@ Algorithms
 * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
 * [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
 ***
-
-
-Android Native Development Kit (NDK)
-* [Add C++ To Android Project](https://github.com/maxterjy/invistd/blob/master/android/ndk/Add%20C%2B%2B%20To%20Android%20Project.pdf)
-* [Cross CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Cross%20CPU%20Archiectures%20Application.pdf)
-* [Specific CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Specific%20CPU%20Architectures%20Application.pdf)
-*  Standalone Toolchains
-* * [g++](https://github.com/maxterjy/invistd/blob/master/android/ndk/g%2B%2B%20manual.pdf)
-* * [clang++](https://github.com/maxterjy/invistd/blob/master/android/ndk/clang%2B%2B%20manual.pdf)
-***
-
-
 
 Linux
 * [Process](https://github.com/maxterjy/invistd/blob/master/c%2B%2B/multithread/process.pdf)
