@@ -29,7 +29,7 @@ Algorithms
 
 Kotlin
 * [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
-* [Kotlin for C++ Developer - Array](https://medium.com/@maxterjy/kotlin-for-c-programmer-array-array-be3b95dc776e)
+* [Kotlin for C++ Developer - Array](https://medium.com/@maxterjy/kotlin-for-c-developer-array-4fde9c98e8e)
 ***
 
 Linux
