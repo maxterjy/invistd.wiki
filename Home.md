@@ -19,6 +19,7 @@ Android
 ***
 
 Algorithms  
+* [Selection Sort](https://medium.com/@maxterjy/selection-sort-6e5ebc3a8d8e)
 * [Bubble Sort](https://medium.com/@maxterjy/bubble-sort-ad046d23be71?sk=f87ffbac323db18524a36d3052a6eabf)
 * [TopCoder Grocery Bagger](https://medium.com/@maxterjy/topcoder-grocery-bagger-fbadb096d83f)
 * [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
