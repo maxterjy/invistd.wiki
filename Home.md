@@ -19,6 +19,7 @@ Android
 ***
 
 Algorithms  
+* [Quick Sort](https://medium.com/@maxterjy/quick-sort-df1a56655a85)
 * [Merge Sort](https://medium.com/@maxterjy/merge-sort-85c77fac6b28)
 * [Insertion Sort](https://medium.com/@maxterjy/insertion-sort-d37844a8aab6)
 * [Selection Sort](https://medium.com/@maxterjy/selection-sort-6e5ebc3a8d8e)
