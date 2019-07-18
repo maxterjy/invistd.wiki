@@ -2,6 +2,20 @@ Table of content
 
 ***
 
+Algorithms  
+* [Fewest of Coins To Make](https://medium.com/@maxterjy/fewest-of-coins-19388fdbff24)
+* [Quick Sort](https://medium.com/@maxterjy/quick-sort-df1a56655a85)
+* [Merge Sort](https://medium.com/@maxterjy/merge-sort-85c77fac6b28)
+* [Insertion Sort](https://medium.com/@maxterjy/insertion-sort-d37844a8aab6)
+* [Selection Sort](https://medium.com/@maxterjy/selection-sort-6e5ebc3a8d8e)
+* [Bubble Sort](https://medium.com/@maxterjy/bubble-sort-ad046d23be71?sk=f87ffbac323db18524a36d3052a6eabf)
+* [TopCoder Grocery Bagger](https://medium.com/@maxterjy/topcoder-grocery-bagger-fbadb096d83f)
+* [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
+* [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
+* [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
+* [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
+***
+
 Android
 * [Safe Args for Navigation](https://medium.com/@maxterjy/android-safe-args-for-navigation-856aa410fa05)
 * [Data Binding on Fragment, RecyclerView](https://medium.com/@maxterjy/android-data-binding-on-fragment-recyclerview-4107e502aeac)
@@ -16,20 +30,6 @@ Android
 * [Specific CPU Architectures Application](https://github.com/maxterjy/invistd/blob/master/android/ndk/Specific%20CPU%20Architectures%20Application.pdf)
 * [g++](https://github.com/maxterjy/invistd/blob/master/android/ndk/g%2B%2B%20manual.pdf)
 * [clang++](https://github.com/maxterjy/invistd/blob/master/android/ndk/clang%2B%2B%20manual.pdf)
-***
-
-Algorithms  
-* [Fewest of Coins To Make](https://medium.com/@maxterjy/fewest-of-coins-19388fdbff24)
-* [Quick Sort](https://medium.com/@maxterjy/quick-sort-df1a56655a85)
-* [Merge Sort](https://medium.com/@maxterjy/merge-sort-85c77fac6b28)
-* [Insertion Sort](https://medium.com/@maxterjy/insertion-sort-d37844a8aab6)
-* [Selection Sort](https://medium.com/@maxterjy/selection-sort-6e5ebc3a8d8e)
-* [Bubble Sort](https://medium.com/@maxterjy/bubble-sort-ad046d23be71?sk=f87ffbac323db18524a36d3052a6eabf)
-* [TopCoder Grocery Bagger](https://medium.com/@maxterjy/topcoder-grocery-bagger-fbadb096d83f)
-* [Longest Increasing Subsequence](https://medium.com/@maxterjy/longest-increasing-subsequence-b10893ada6a8)
-* [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
-* [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
-* [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
 ***
 
 Kotlin
