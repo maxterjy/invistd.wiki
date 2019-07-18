@@ -19,6 +19,7 @@ Android
 ***
 
 Algorithms  
+* [Fewest of Coins To Make](https://medium.com/@maxterjy/fewest-of-coins-19388fdbff24)
 * [Quick Sort](https://medium.com/@maxterjy/quick-sort-df1a56655a85)
 * [Merge Sort](https://medium.com/@maxterjy/merge-sort-85c77fac6b28)
 * [Insertion Sort](https://medium.com/@maxterjy/insertion-sort-d37844a8aab6)
