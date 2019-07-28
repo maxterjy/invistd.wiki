@@ -3,6 +3,8 @@ Table of content
 ***
 
 Algorithms  
+* [Triple Step](https://medium.com/@maxterjy/triple-step-1803166fba16)
+* [Knapsack](https://medium.com/@maxterjy/knapsack-939baba6e802)
 * [Fewest of Coins To Make](https://medium.com/@maxterjy/fewest-of-coins-19388fdbff24)
 * [Quick Sort](https://medium.com/@maxterjy/quick-sort-df1a56655a85)
 * [Merge Sort](https://medium.com/@maxterjy/merge-sort-85c77fac6b28)
