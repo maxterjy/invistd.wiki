@@ -3,6 +3,7 @@ Table of content
 ***
 
 Algorithms  
+* [Robot In A Grid](https://medium.com/@maxterjy/robot-in-a-grid-c78061a9eeb0)
 * [Triple Step](https://medium.com/@maxterjy/triple-step-1803166fba16)
 * [Knapsack](https://medium.com/@maxterjy/knapsack-939baba6e802)
 * [Fewest of Coins To Make](https://medium.com/@maxterjy/fewest-of-coins-19388fdbff24)
