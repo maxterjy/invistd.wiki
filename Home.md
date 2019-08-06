@@ -3,6 +3,10 @@ Table of content
 ***
 
 Algorithms  
+* [Evaluate Boolean Expression](https://medium.com/@maxterjy/evaluate-boolean-expression-1ea7a1863bae)
+* [Decrease Elements To Make Array Zigzag](https://medium.com/@maxterjy/decrease-elements-to-make-array-zigzag-56898d541000)
+* [All Parentheses Combinations](https://medium.com/@maxterjy/all-parentheses-combinations-553abe62d861)
+* [Magic Element](https://medium.com/@maxterjy/magic-element-fbef3cbd0e71)
 * [Robot In A Grid](https://medium.com/@maxterjy/robot-in-a-grid-c78061a9eeb0)
 * [Triple Step](https://medium.com/@maxterjy/triple-step-1803166fba16)
 * [Knapsack](https://medium.com/@maxterjy/knapsack-939baba6e802)
