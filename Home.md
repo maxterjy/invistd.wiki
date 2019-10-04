@@ -27,7 +27,11 @@ Algorithms
 * [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
 ***
 
-Android
+Java Native Interface & Android Native Development Kit   
+* [JNI Part 1 - Inside JVM](https://medium.com/@maxterjy/jni-part-1-inside-jvm-cae2eb08eb87)
+***
+
+Android   
 * [ViewModel, LiveData](https://medium.com/@maxterjy/android-viewmodel-livedata-ba5e626c734a)
 * [Tag merge](https://medium.com/@maxterjy/android-merge-tag-7be92780bf5a)
 * [Fragment & AysncTask on Device Rotation](https://medium.com/@maxterjy/handle-fragment-and-aysnctask-on-device-rotation-in-android-bbab16a3029f?source=friends_link&sk=27cab1010a15933bb5de92995ac8de69)
