@@ -3,6 +3,10 @@ Table of content
 ***
 
 Algorithms  
+* [Interleave string](https://medium.com/@maxterjy/interleave-string-f01c702a776e)
+* [Edit Distance](https://medium.com/@maxterjy/edit-distance-436f6113b493)
+* [Head Recursion & Linked List](https://medium.com/@maxterjy/head-recursion-linked-list-37e130848856)
+* [Coin Change 2](https://medium.com/@maxterjy/coin-change-2-db0f004ee8d5)
 * [Evaluate Boolean Expression](https://medium.com/@maxterjy/evaluate-boolean-expression-1ea7a1863bae)
 * [Decrease Elements To Make Array Zigzag](https://medium.com/@maxterjy/decrease-elements-to-make-array-zigzag-56898d541000)
 * [All Parentheses Combinations](https://medium.com/@maxterjy/all-parentheses-combinations-553abe62d861)
