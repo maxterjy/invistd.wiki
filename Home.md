@@ -42,7 +42,6 @@ Android
 Kotlin
 * [Serialization](https://medium.com/@maxterjy/kotlin-serialization-f1acf422d6dd)
 * [IO Stream](https://medium.com/@maxterjy/kotlin-io-stream-64f1988df71d)
-* [Higher Order Functions In Anatomic](https://medium.com/@maxterjy/kotlin-higher-order-functions-in-anatomic-ffb49e9e4dff)
 * [Kotlin for C++ Developer - Array](https://medium.com/@maxterjy/kotlin-for-c-developer-array-4fde9c98e8e)
 ***
 
