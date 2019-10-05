@@ -2,6 +2,11 @@ Table of content
 
 ***
 
+Java Native Interface & Android Native Development Kit   
+* [JNI Part 1 - JVM](https://medium.com/@maxterjy/jni-part-1-inside-jvm-cae2eb08eb87)
+* [JNI Part 2 -  Java Application Uses C Library](https://medium.com/@maxterjy/jni-part-2-java-application-uses-c-library-3b78bcbc64d4)
+***
+
 Algorithms  
 * [Interleave string](https://medium.com/@maxterjy/interleave-string-f01c702a776e)
 * [Edit Distance](https://medium.com/@maxterjy/edit-distance-436f6113b493)
@@ -25,11 +30,6 @@ Algorithms
 * [Topcoder MagicNumberThree](https://medium.com/@maxterjy/topcoder-magicnumberthree-e678afb0f213)
 * [Fracal](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/fractal.md)
 * [Recursive Multiply](https://github.com/maxterjy/invistd/blob/master/algorithms/recursion/recursive_multiply.md)
-***
-
-Java Native Interface & Android Native Development Kit   
-* [JNI Part 1 - JVM](https://medium.com/@maxterjy/jni-part-1-inside-jvm-cae2eb08eb87)
-* [JNI Part 2 -  Java Application Uses C Library](https://medium.com/@maxterjy/jni-part-2-java-application-uses-c-library-3b78bcbc64d4)
 ***
 
 Android   
