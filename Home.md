@@ -28,7 +28,8 @@ Algorithms
 ***
 
 Java Native Interface & Android Native Development Kit   
-* [JNI Part 1 - Inside JVM](https://medium.com/@maxterjy/jni-part-1-inside-jvm-cae2eb08eb87)
+* [JNI Part 1 - JVM](https://medium.com/@maxterjy/jni-part-1-inside-jvm-cae2eb08eb87)
+* [JNI Part 2 -  Java Application Uses C Library](https://medium.com/@maxterjy/jni-part-2-java-application-uses-c-library-3b78bcbc64d4)
 ***
 
 Android   
